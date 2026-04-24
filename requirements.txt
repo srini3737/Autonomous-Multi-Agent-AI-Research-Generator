@@ -1,0 +1,14 @@
+crewai
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+sentence-transformers
+fastapi
+uvicorn
+chromadb
+arxiv
+python-dotenv
+rich
+sse-starlette
+pydantic
